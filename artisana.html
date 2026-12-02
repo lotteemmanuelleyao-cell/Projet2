@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ivoire Market</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Bloc qui porte l'image de fond (barre + accueil) -->
+   <div class="hero">
+
+    <header class="barre-navigation">
+      <img class="Logo" src="images/Logo éléphant Ivoire Market.png" alt="Ivoire Market">
+
+      <nav class="menu">
+        <a href="#" class="lien actif">ACCUEIL</a>
+        <a href="#" class="lien">Boutique</a>
+        <a href="#" class="lien">A Propos de Nous</a>
+        <a href="#" class="lien">Creer un compte</a>
+      </nav>
+
+      <div class="actions">
+        <a href="#" class="icone"><i class="fa-solid fa-user"></i></a>
+        <a href="#" class="icone"><i class="fa-solid fa-cart-shopping"></i></a>
+        <a href="#" class="icone"><i class="fa-solid fa-magnifying-glass"></i></a>
+        <a href="#" class="bouton">Order Online</a>
+      </div>
+    </header>
+
+    <!-- PARTIE IVOIRE MARKET : ici, sous le header, dans .hero -->
+     <!-- SECTION MENU -->
+       <section class="accueil">
+
+      <!-- Les 3 slides (un seul visible à la fois) -->
+      <div class="slide actif">
+        <h1 class="titre">Ivoire Market</h1>
+        <p class="texte">Découvrez le meilleur de la Côte d'Ivoire : mode, artisanat, beauté et saveurs locales.</p>
+      </div>
+
+      <div class="slide">
+        <h1 class="titre">Mode &amp; Artisanat</h1>
+        <p class="texte">Pagnes, camisoles et créations faites main par nos artisans ivoiriens.</p>
+      </div>
+
+      <div class="slide">
+        <h1 class="titre">Saveurs Locales</h1>
+        <p class="texte">Garba, foutou banane et beurre de karité : le goût authentique du pays.</p>
+      </div>
+
+      <!-- Les 3 points -->
+      <div class="points">
+        <span class="point actif"></span>
+        <span class="point"></span>
+        <span class="point"></span>
+      </div>
+
+      <a href="#" class="bouton">Order Now</a>
+    </section>
+
+  </div> <!-- fin de .hero -->
+
+
+<!-- SECTION MENU -->
+<section class="menu-section" id="menu">
+
+    <h2>Nos Catégories</h2>
+
+    <!-- Catégories -->
+    <div class="menu-categories">
+        <button class="active">Tout</button>
+        <button>Beauté</button>
+        <button>Mode</button>
+        <button>Artisanat</button>
+        <button>Maison et Accéssoire</button>
+        <button>Alimentation</button>
+    </div>
+
+    <!-- Liste des Articles -->
+    <div class="menu-container">
+
+        <!-- Cat 1 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/yes.jpg" alt="Alimentation">
+            </div>
+            <div class="menu-info">
+                <h3>Bon foutou Banane Sauce Graine</h3>
+                <p>Un déliceux plat préparée avec des ingrédients frais et savoureux.</p>
+                <div class="menu-bottom">
+                    <span>2 988 FCFA</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- cat 2 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/artisanat.jpg" alt="Artisanat">
+            </div>
+            <div class="menu-info">
+                <h3>Pagne Baoulé</h3>
+                <p>Tissus Ivoirien fait à la main à Bomizambo</p>
+                <div class="menu-bottom">
+                    <span>4 6744 FCFA *3 Morceaux</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cat 3 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/beaute.jpg" alt="Beauté">
+            </div>
+            <div class="menu-info">
+                <h3>Beurre de Karité</h3><p>Matière grasse végétale issue des amandes du fruit du Karité.</p>
+                <div class="menu-bottom">
+                    <span>3 500 FCFA  400gr</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Plat 4 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/P.jpg" alt="Mode">
+            </div>
+            <div class="menu-info">
+                <h3>Camisolle Traditionnelle</h3>
+                <p>Des pâtes délicieuses accompagnées d'une sauce savoureuse.</p>
+                <div class="menu-bottom">
+                    <span>2 500 FCFA</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Plat 5 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/T.jpg" alt="Maison & Accéssoire">
+            </div>
+            <div class="menu-info">
+                <h3>Oeuvre d'Art en Bois </h3>
+                <p>Symbols de la beauté Africaine et de l'élégance féminine</p>
+                <div class="menu-bottom">
+                    <span>40 500 FCFA</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Plat 6 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/Garba ivoirien.jpg" alt="Alimentation">
+            </div>
+            <div class="menu-info">
+                <h3>Spécial Garba Local</h3>
+                <p>Un Garba fait par les 'Aoushia'.</p>
+                <div class="menu-bottom">
+                    <span>1 450 FCFA Le Plat</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- cat 7 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/savon.jpg" alt="Beauté">
+            </div>
+            <div class="menu-info">
+                <h3>Savon Noird</h3>
+                <p>Produit naturel polyvalant sous formes de savons utilisé pour les soins de la peau/p>
+                <div class="menu-bottom">
+                    <span>5 000 FCFA Pour 500gr</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+        <!-- cat 8 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/eventaille.jpg" alt="Artisanat">
+            </div>
+            <div class="menu-info">
+                <h3>Eventaille</h3>
+                <p>Objet traditionnel pratique en temps de chaleur</p>
+                <div class="menu-bottom">
+                    <span>3 000 FCFA</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+         <!-- cat 9 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/pizza3.jpg" alt="Pizza">
+            </div>
+            <div class="menu-info">
+                <h3>Special Pizza</h3>
+                <p>Une pizza préparée avec une sélection de délicieux ingrédients.</p>
+                <div class="menu-bottom">
+                    <span>5 000 FCFA</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ivoire Market</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Bloc qui porte l'image de fond (barre + accueil) -->
+   <div class="hero">
+
+    <header class="barre-navigation">
+      <img class="Logo" src="images/Logo éléphant Ivoire Market.png" alt="Ivoire Market">
+
+      <nav class="menu">
+        <a href="#" class="lien actif">ACCUEIL</a>
+        <a href="#" class="lien">Boutique</a>
+        <a href="#" class="lien">A Propos de Nous</a>
+        <a href="#" class="lien">Creer un compte</a>
+      </nav>
+
+      <div class="actions">
+        <a href="#" class="icone"><i class="fa-solid fa-user"></i></a>
+        <a href="#" class="icone"><i class="fa-solid fa-cart-shopping"></i></a>
+        <a href="#" class="icone"><i class="fa-solid fa-magnifying-glass"></i></a>
+        <a href="#" class="bouton">Order Online</a>
+      </div>
+    </header>
+
+    <!-- PARTIE IVOIRE MARKET : ici, sous le header, dans .hero -->
+     <!-- SECTION MENU -->
+       <section class="accueil">
+
+      <!-- Les 3 slides (un seul visible à la fois) -->
+      <div class="slide actif">
+        <h1 class="titre">Ivoire Market</h1>
+        <p class="texte">Découvrez le meilleur de la Côte d'Ivoire : mode, artisanat, beauté et saveurs locales.</p>
+      </div>
+
+      <div class="slide">
+        <h1 class="titre">Mode &amp; Artisanat</h1>
+        <p class="texte">Pagnes, camisoles et créations faites main par nos artisans ivoiriens.</p>
+      </div>
+
+      <div class="slide">
+        <h1 class="titre">Saveurs Locales</h1>
+        <p class="texte">Garba, foutou banane et beurre de karité : le goût authentique du pays.</p>
+      </div>
+
+      <!-- Les 3 points -->
+      <div class="points">
+        <span class="point actif"></span>
+        <span class="point"></span>
+        <span class="point"></span>
+      </div>
+
+      <a href="#" class="bouton">Order Now</a>
+    </section>
+
+  </div> <!-- fin de .hero -->
+
+
+<!-- SECTION MENU -->
+<section class="menu-section" id="menu">
+
+    <h2>Nos Catégories</h2>
+
+    <!-- Catégories -->
+    <div class="menu-categories">
+        <button class="active">Tout</button>
+        <button>Beauté</button>
+        <button>Mode</button>
+        <button>Artisanat</button>
+        <button>Maison et Accéssoire</button>
+        <button>Alimentation</button>
+    </div>
+
+    <!-- Liste des Articles -->
+    <div class="menu-container">
+
+        <!-- Cat 1 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/1.jpg" alt="Artisanat">
+            </div>
+            <div class="menu-info">
+                <h3>Boîte artisanale tressée en fibres naturelles</h3>
+                <p>Cette magnifique boîte tressée en fibres naturelles allie élégance, tradition et fonctionnalité</p> <br>
+                <p>Parfaite pour conserver bijoux, accessoires, souvenirs ou petits objets du quotidien.</p>
+                <div class="menu-bottom">
+                    <span>2000 FCFA</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- cat 2 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/4.jpg" alt="Artisanat">
+            </div>
+            <div class="menu-info">
+                <h3>Tissu Kente traditionnel africain</h3>
+                <p>Réalisé selon un savoir-faire africain ancestral, ce tissu apporte une touche authentique et élégante à votre style</p>
+                <div class="menu-bottom">
+                    <span>29999 FCFA 1 Morceaux</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cat 3 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/5.jpg" alt="Artisanat">
+            </div>
+            <div class="menu-info">
+                <h3>Présentoir artisanal en rotin tressé</h3>
+                <p>Fabriqué à la main avec des matériaux naturels, il associe élégance, légèreté et robustesse.</p> <br>
+                <p>Mettez en valeur vos fruits, pâtisseries, snacks ou objets décoratifs grâce à ce superbe présentoir artisanal en rotin tressé.</p>
+                <div class="menu-bottom">
+                    <span>10000 FCFA </span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Plat 4 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/7.jpg" alt="Artisanat">
+            </div>
+            <div class="menu-info">
+                <h3> Jarre en terre cuite</h3>
+                <p>Alliant esthétique et utilité, cette jarre de 10L est parfaite pour conserver de l'eau de façon naturelle ou comme objet décoratif</p>
+                <div class="menu-bottom">
+                    <span> 15000 FCFA</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Plat 5 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/3.jpg" alt="Artisanat">
+            </div>
+            <div class="menu-info">
+                <h3>Parure artisanale en perles </h3>
+                <p>Sublimez votre style avec cette magnifique parure composée de perles colorées et de cauris naturels.</p> <br>
+                <p>Chaque pièce est assemblée à la main pour créer un bijou unique qui reflète le riche patrimoine culturel africain.</p>
+                <div class="menu-bottom">
+                    <span> 5000 FCFA Le trio </span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Plat 6 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/18.jpg" alt="Artisanat">
+            </div>
+            <div class="menu-info">
+                <h3>Banquette en rotin naturel</h3>
+                <p>Mobilier africain fait main en rotin tressé avec son dossier en forme de soleil qui lui confère un design unique qui allie confort, esthétique et authenticité.</p> <br>
+                <p> Il s'intègre parfaitement dans un salon, une véranda, un jardin ou un espace de détente.</p>
+                <div class="menu-bottom">
+                    <span>45000 FCFA </span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- cat 7 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/16.jpg" alt="Artisanat">
+            </div>
+            <div class="menu-info">
+                <h3>Sculpture murale en bois</h3>
+                    <p>Inspirée de l'art africain traditionnel, cette œuvre décorative en bois est ornée de magnifiques détails qui reflètent l'héritage culturel et le savoir-faire des artisans.</p>
+                <div class="menu-bottom">
+                    <span>10000 FCFA L'unité</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+        <!-- cat 8 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/10.jpg" alt="Artisanat">
+            </div>
+            <div class="menu-info">
+                <h3>Peigne en bois sculpté</h3>
+                <p>Inspiré des symboles traditionnels africains, il est conçu aussi bien comme accessoire capillaire que comme objet de décoration.</p>
+                <div class="menu-bottom">
+                    <span>3 000 FCFA L'unité</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+         <!-- cat 9 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/17.jpg" alt="Artisanat">
+            </div>
+            <div class="menu-info">
+                <h3>Collier en cauris et perles</h3>
+                <p>Magnifique collier artisanal confectionné à partir de cauris naturels et de perles délicates</p> <br> 
+                <p>Idéal pour les cérémonies, les événements culturels ou pour sublimer votre style au quotidien</p>
+                <div class="menu-bottom">
+                    <span> 9990FCFA</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+         <!-- cat 10 -->
+            <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/13.jpg" alt="Artisanat">
+            </div>
+            <div class="menu-info">
+                <h3>Tissu artisanal africain</h3>
+                <p>Découvrez ce magnifique tissu artisanal africain aux motifs géométriques raffinés et aux couleurs chaleureuses.</p> <br>
+                <p>Confectionné avec soin selon un savoir-faire traditionnel, il est idéal pour la réalisation de vêtements, accessoires de mode et articles de décoration.</p>
+                <div class="menu-bottom">
+                    <span>35000 FCFA 1 Morceaux</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ivoire Market</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Bloc qui porte l'image de fond (barre + accueil) -->
+   <div class="hero">
+
+    <header class="barre-navigation">
+      <img class="Logo" src="images/Logo éléphant Ivoire Market.png" alt="Ivoire Market">
+
+      <nav class="menu">
+        <a href="#" class="lien actif">ACCUEIL</a>
+        <a href="#" class="lien">Boutique</a>
+        <a href="#" class="lien">A Propos de Nous</a>
+        <a href="#" class="lien">Creer un compte</a>
+      </nav>
+
+      <div class="actions">
+        <a href="#" class="icone"><i class="fa-solid fa-user"></i></a>
+        <a href="#" class="icone"><i class="fa-solid fa-cart-shopping"></i></a>
+        <a href="#" class="icone"><i class="fa-solid fa-magnifying-glass"></i></a>
+        <a href="#" class="bouton">Order Online</a>
+      </div>
+    </header>
+
+    <!-- PARTIE IVOIRE MARKET : ici, sous le header, dans .hero -->
+     <!-- SECTION MENU -->
+       <section class="accueil">
+
+      <!-- Les 3 slides (un seul visible à la fois) -->
+      <div class="slide actif">
+        <h1 class="titre">Ivoire Market</h1>
+        <p class="texte">Découvrez le meilleur de la Côte d'Ivoire : mode, artisanat, beauté et saveurs locales.</p>
+      </div>
+
+      <div class="slide">
+        <h1 class="titre">Mode &amp; Artisanat</h1>
+        <p class="texte">Pagnes, camisoles et créations faites main par nos artisans ivoiriens.</p>
+      </div>
+
+      <div class="slide">
+        <h1 class="titre">Saveurs Locales</h1>
+        <p class="texte">Garba, foutou banane et beurre de karité : le goût authentique du pays.</p>
+      </div>
+
+      <!-- Les 3 points -->
+      <div class="points">
+        <span class="point actif"></span>
+        <span class="point"></span>
+        <span class="point"></span>
+      </div>
+
+      <a href="#" class="bouton">Order Now</a>
+    </section>
+
+  </div> <!-- fin de .hero -->
+
+
+<!-- SECTION MENU -->
+<section class="menu-section" id="menu">
+
+    <h2>Nos Catégories</h2>
+
+    <!-- Catégories -->
+    <div class="menu-categories">
+        <button class="active">Tout</button>
+        <button>Beauté</button>
+        <button>Mode</button>
+        <button>Artisanat</button>
+        <button>Maison et Accéssoire</button>
+        <button>Alimentation</button>
+    </div>
+
+    <!-- Liste des Articles -->
+    <div class="menu-container">
+
+        <!-- Cat 1 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/yes.jpg" alt="Alimentation">
+            </div>
+            <div class="menu-info">
+                <h3>Bon foutou Banane Sauce Graine</h3>
+                <p>Un déliceux plat préparée avec des ingrédients frais et savoureux.</p>
+                <div class="menu-bottom">
+                    <span>2 988 FCFA</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- cat 2 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/artisanat.jpg" alt="Artisanat">
+            </div>
+            <div class="menu-info">
+                <h3>Pagne Baoulé</h3>
+                <p>Tissus Ivoirien fait à la main à Bomizambo</p>
+                <div class="menu-bottom">
+                    <span>4 6744 FCFA *3 Morceaux</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cat 3 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/beaute.jpg" alt="Beauté">
+            </div>
+            <div class="menu-info">
+                <h3>Beurre de Karité</h3><p>Matière grasse végétale issue des amandes du fruit du Karité.</p>
+                <div class="menu-bottom">
+                    <span>3 500 FCFA  400gr</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Plat 4 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/P.jpg" alt="Mode">
+            </div>
+            <div class="menu-info">
+                <h3>Camisolle Traditionnelle</h3>
+                <p>Des pâtes délicieuses accompagnées d'une sauce savoureuse.</p>
+                <div class="menu-bottom">
+                    <span>2 500 FCFA</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Plat 5 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/T.jpg" alt="Maison & Accéssoire">
+            </div>
+            <div class="menu-info">
+                <h3>Oeuvre d'Art en Bois </h3>
+                <p>Symbols de la beauté Africaine et de l'élégance féminine</p>
+                <div class="menu-bottom">
+                    <span>40 500 FCFA</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Plat 6 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/Garba ivoirien.jpg" alt="Alimentation">
+            </div>
+            <div class="menu-info">
+                <h3>Spécial Garba Local</h3>
+                <p>Un Garba fait par les 'Aoushia'.</p>
+                <div class="menu-bottom">
+                    <span>1 450 FCFA Le Plat</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- cat 7 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/savon.jpg" alt="Beauté">
+            </div>
+            <div class="menu-info">
+                <h3>Savon Noird</h3>
+                <p>Produit naturel polyvalant sous formes de savons utilisé pour les soins de la peau/p>
+                <div class="menu-bottom">
+                    <span>5 000 FCFA Pour 500gr</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+        <!-- cat 8 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/eventaille.jpg" alt="Artisanat">
+            </div>
+            <div class="menu-info">
+                <h3>Eventaille</h3>
+                <p>Objet traditionnel pratique en temps de chaleur</p>
+                <div class="menu-bottom">
+                    <span>3 000 FCFA</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+         <!-- cat 9 -->
+        <div class="menu-card">
+            <div class="menu-image">
+                <img src="images/pizza3.jpg" alt="Pizza">
+            </div>
+            <div class="menu-info">
+                <h3>Special Pizza</h3>
+                <p>Une pizza préparée avec une sélection de délicieux ingrédients.</p>
+                <div class="menu-bottom">
+                    <span>5 000 FCFA</span>
+                    <button>🛒</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+</body>
+</html>
